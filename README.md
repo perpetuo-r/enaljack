@@ -1,0 +1,1 @@
+Como usar: Copie o código, abra o blooket, aperte f12 ou clique com o botão direito e clique em instacionar, vá em console, cole o código e aperte enter, se não for digite "allow pasting" e coloque o código denovo
